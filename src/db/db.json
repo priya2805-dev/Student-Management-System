@@ -1,0 +1,54 @@
+
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Priya",
+      "age": 22,
+      "course": "MCA",
+      "email": "priya@gmail.com"
+    },
+    {
+      "id": "2",
+      "name": "Samm",
+      "age": 23,
+      "course": "BCA",
+      "email": "rahul@gmail.com"
+    },
+    {
+      "id": "3",
+      "name": "Himanshi",
+      "age": 21,
+      "course": "BSc Computer Science",
+      "email": "anjali@gmail.com"
+    },
+    {
+      "id": "4",
+      "name": "Aman",
+      "age": 24,
+      "course": "MCA",
+      "email": "aman@gmail.com"
+    },
+    {
+      "id": "5",
+      "name": "Aditya",
+      "age": 22,
+      "course": "BBA",
+      "email": "sneha@gmail.com"
+    },
+    {
+      "id": "6",
+      "name": "Avdesh",
+      "age": 25,
+      "course": "BTech",
+      "email": "karan@gmail.com"
+    },
+    {
+      "id": "7",
+      "name": "kajal",
+      "age": 23,
+      "course": "MCA",
+      "email": "neha@gmail.com"
+    }
+  ]
+}
